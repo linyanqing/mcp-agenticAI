@@ -1,0 +1,21 @@
+Airline Refund and Baggage Policy (Qantas-style demo)
+
+1. Refund Policy
+- Domestic tickets: Refundable within 24 hours of booking with no fee.
+- International tickets: Refundable within 48 hours of booking with no fee.
+- After these windows, refunds may incur a cancellation fee (AUD $150 for domestic, AUD $300 for international).
+- Non-refundable fares may be eligible for a credit voucher, valid for 12 months.
+
+2. Flight Changes
+- Domestic: Free changes up to 24 hours before departure.
+- International: One free change permitted up to 48 hours before departure; subsequent changes cost AUD $250.
+
+3. Baggage Allowance
+- Domestic Economy: 1 checked bag (23 kg) + 1 cabin bag (7 kg).
+- International Economy: 2 checked bags (23 kg each) + 1 cabin bag (7 kg).
+- Business Class: 2 checked bags (32 kg each) + 2 cabin bags (7 kg each).
+
+4. Special Cases
+- Medical emergencies: Refunds processed without cancellation fee if supporting documents are provided.
+- Weather disruptions: Passengers may choose between rebooking or full refund.
+
